@@ -1,0 +1,198 @@
+/* خلفية بيج */
+body {
+  background: #f5e8d3;
+  font-family: "Tahoma", sans-serif;
+  margin: 0;
+  padding: 0;
+  direction: rtl;
+  text-align: center;
+}
+
+/* كلمة chocoVelvet */
+.brand {
+  color: #ffffff;
+  font-weight: bold;
+}
+
+/* الهيدر */
+.header {
+  background: #4b3a2f;
+  color: white;
+  padding: 25px 10px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 32px;
+}
+
+/* القائمة أعلى الصفحة */
+.navbar ul {
+  list-style: none;
+  margin: 0;
+  padding: 15px 0;
+  background: #e7d6c4;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #4b3a2f;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+/* عنوان القسم */
+.title {
+  margin-top: 25px;
+  color: #4b3a2f;
+}
+
+/* الفورم */
+.order-form {
+  width: 90%;
+  max-width: 500px;
+  background: #fff;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px #cdb9a0;
+  text-align: right;
+}
+
+/* أجزاء الفورم */
+fieldset {
+  border: 2px solid #d2bba3;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  padding: 15px;
+}
+
+legend {
+  font-weight: bold;
+  color: #4b3a2f;
+  padding: 0 5px;
+}
+
+/* الحقول */
+label {
+  font-weight: bold;
+  color: #4b3a2f;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 8px;
+  margin: 6px 0 15px;
+  border: 1px solid #bfa993;
+  border-radius: 6px;
+}
+
+/* الراديو */
+.radio-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* الأزرار */
+.buttons-row {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.btn {
+  width: 48%;
+  padding: 10px;
+  background: #4b3a2f;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.reset {
+  background: #b39a84;
+}
+
+/* الفوتر */
+.footer {
+  background: #4b3a2f;
+  color: white;
+  padding: 15px 0;
+  margin-top: 40px;
+}
+
+/* زر الوضع الليلي */
+.dark-btn {
+  position: fixed;
+  top: 15px;
+  left: 15px;
+  background: #4b3a2f;
+  color: #f5e8d3;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  z-index: 1000;
+}
+
+/* ----- الوضع الليلي ----- */
+body.dark-mode {
+  background: #2b2b2b;
+  color: #ffffff;
+}
+
+/* الفورم في الوضع الليلي */
+.dark-mode .order-form {
+  background: #3a3a3a;
+  box-shadow: 0 0 10px #000000aa;
+}
+
+/* الهيدر والفوتر في الوضع الليلي */
+.dark-mode .header,
+.dark-mode .footer {
+  background: #000;
+  color: #fff;
+}
+
+/* النصوص */
+.dark-mode label,
+.dark-mode legend,
+.dark-mode .title,
+.dark-mode .brand {
+  color: #fff;
+}
+
+/* الحقول */
+.dark-mode input,
+.dark-mode select,
+.dark-mode textarea {
+  background: #555;
+  color: white;
+  border: 1px solid #888;
+}
+
+/* القائمة */
+.dark-mode .navbar ul {
+  background: #444;
+}
+
+.dark-mode .navbar a {
+  color: #fff;
+}
+
+/* الأزرار في الوضع الليلي */
+.dark-mode .btn {
+  background: #000;
+}
+
+.dark-mode .reset {
+  background: #555;
+}

@@ -1,0 +1,151 @@
+/* الخلفية العامة */
+body {
+    background-color: #f5e8d3; /* بيج */
+    font-family: "Cairo", sans-serif;
+    margin: 0;
+    padding: 0;
+    direction: rtl;
+    text-align: center;
+}
+
+/* العنوان الرئيسي */
+.header h1 {
+    margin: 20px 0 5px;
+    font-size: 32px;
+    color: #4b2e19; /* بني */
+}
+
+.brand {
+    color: #4b2e19;
+    font-weight: bold;
+}
+
+/* نص تحت العنوان */
+.header p {
+    margin-top: 0;
+    color: #6d4b32;
+}
+
+/* شريط التنقل */
+.navbar {
+    background-color: #4b2e19;
+    padding: 10px 0;
+}
+
+.navbar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.navbar a {
+    color: #f5e8d3;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.navbar a:hover {
+    text-decoration: underline;
+}
+
+/* عنوان القسم */
+.title {
+    font-size: 28px;
+    margin-top: 25px;
+    color: #4b2e19;
+}
+
+/* صندوق المنتج */
+.product-box {
+    width: 300px;
+    background: #ffffffdd;
+    padding: 15px;
+    margin: 20px auto;
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px #00000025;
+}
+
+/* صورة المنتج */
+.product-img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* عنوان المنتج */
+.product-box h3 {
+    color: #4b2e19;
+    margin-bottom: 5px;
+}
+
+/* السعر */
+.price {
+    font-weight: bold;
+    color: #6d4b32;
+}
+
+/* الفوتر */
+.footer {
+    background-color: #4b2e19;
+    color: #f5e8d3;
+    padding: 12px 0;
+    margin-top: 40px;
+}
+/* زر الوضع الليلي */
+.dark-btn {
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    padding: 10px 15px;
+    font-size: 16px;
+    background-color: #4b2e19;
+    color: #f5e8d3;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    z-index: 9999;
+}
+
+.dark-btn:hover {
+    opacity: 0.8;
+}
+
+/* الوضع الليلي */
+.dark-mode {
+    background-color: #1a1a1a;
+    color: #f5f5f5;
+}
+
+.dark-mode .header h1,
+.dark-mode .title,
+.dark-mode .product-box h3 {
+    color: #ffe9c4;
+}
+
+.dark-mode .header p {
+    color: #d8cbb4;
+}
+
+.dark-mode .navbar {
+    background-color: #000;
+}
+
+.dark-mode .navbar a {
+    color: #ffe9c4;
+}
+
+.dark-mode .product-box {
+    background: #2a2a2a;
+    box-shadow: 0px 4px 10px #00000055;
+}
+
+.dark-mode .price {
+    color: #ffdd99;
+}
+
+.dark-mode .footer {
+    background-color: #000;
+    color: #ffe9c4;
+}

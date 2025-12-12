@@ -1,0 +1,79 @@
+/* خلفية بيج */
+body {
+  background: #f5e8d3;
+  font-family: "Tahoma", sans-serif;
+  margin: 0;
+  padding: 0;
+  direction: rtl;
+  text-align: center;
+}
+
+/* العنوان */
+.header {
+  background: #4b3a2f;
+  color: white;
+  padding: 25px 0;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 32px;
+}
+
+/* شريط التنقل */
+.navbar ul {
+  list-style: none;
+  margin: 0;
+  padding: 15px 0;
+  background: #e7d6c4;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #4b3a2f;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+/* صندوق المعلومات */
+.contact-box {
+  background: #fff;
+  width: 90%;
+  max-width: 500px;
+  margin: 30px auto;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px #cdb9a0;
+}
+
+.contact-box h2 {
+  color: #4b3a2f;
+  margin-bottom: 20px;
+}
+
+.info p {
+  font-size: 18px;
+  color: #4b3a2f;
+  text-align: right;
+  margin: 12px 0;
+}
+
+strong {
+  color: #3a2d24;
+}
+
+/* الفوتر */
+.footer {
+  background: #4b3a2f;
+  color: white;
+  padding: 15px 0;
+  margin-top: 40px;
+}
+
+.brand {
+  font-weight: bold;
+  color: #fff;
+}

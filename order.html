@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>نموذج الطلب - chocoVelvet</title>
+  <link rel="stylesheet" href="order.css">
+</head>
+<body>
+
+  <!-- زر الوضع الليلي -->
+  <button id="darkModeBtn" class="dark-btn">🌙</button>
+
+  <header class="header">
+    <h1>طلب من <span class="brand">chocoVelvet</span></h1>
+  </header>
+
+  <nav class="navbar">
+    <ul>
+      <li><a href="index.html">الرئيسية</a></li>
+      <li><a href="products.html">المنتجات</a></li>
+      <li><a href="contact.html">تواصل معنا</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <h2 class="title">نموذج طلب الشوكولاتة</h2>
+
+    <form action="#" method="post" class="order-form">
+
+      <fieldset>
+        <legend>معلومات العميل</legend>
+
+        <label for="customerName">الاسم الكامل *</label>
+        <input id="customerName" name="customerName" type="text" required>
+
+        <label for="customerPhone">رقم الهاتف *</label>
+        <input id="customerPhone" name="customerPhone" type="tel" required>
+      </fieldset>
+
+      <fieldset>
+        <legend>تفاصيل الطلب</legend>
+
+        <label for="chocoType">نوع الشوكولاتة *</label>
+        <select id="chocoType" name="chocoType" required>
+          <option value="">-- اختر النوع --</option>
+          <option value="dark">شوكولاتة داكنة</option>
+          <option value="milk">شوكولاتة بالحليب</option>
+          <option value="white">شوكولاتة بيضاء</option>
+          <option value="mix">ميكس</option>
+          <option value="box">بوكس هدايا</option>
+          <option value="custom">حسب الطلب</option>
+        </select>
+
+        <label for="quantity">الكمية *</label>
+        <input id="quantity" name="quantity" type="number" min="1" value="1" required>
+
+        <!-- مكان عرض السعر والمجموع -->
+        <p id="totalBox" style="margin-top: 10px; font-weight: bold;"></p>
+
+      </fieldset>
+
+      <fieldset>
+        <legend>التوصيل</legend>
+
+        <label for="address">العنوان *</label>
+        <textarea id="address" name="address" rows="3" required></textarea>
+
+        <label for="recipientName">اسم المستلم (اختياري)</label>
+        <input id="recipientName" name="recipientName" type="text">
+
+        <label for="recipientPhone">رقم هاتف المستلم (اختياري)</label>
+        <input id="recipientPhone" name="recipientPhone" type="tel">
+      </fieldset>
+
+      <fieldset>
+        <legend>ملاحظات وخيارات</legend>
+
+        <label for="notes">ملاحظات إضافية</label>
+        <textarea id="notes" name="notes" rows="3"></textarea>
+
+        <label>طريقة الدفع</label>
+        <div class="radio-box">
+          <input id="pay-cash" name="payment" type="radio" value="cash" checked>
+          <label for="pay-cash">عند الاستلام</label>
+        </div>
+
+        <div class="radio-box">
+          <input id="pay-online" name="payment" type="radio" value="online">
+          <label for="pay-online">دفع إلكتروني</label>
+        </div>
+      </fieldset>
+
+      <div class="buttons-row">
+        <button class="btn" type="submit">إرسال الطلب</button>
+        <button class="btn reset" type="reset">إعادة تعيين</button>
+      </div>
+
+    </form>
+
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2025 <span class="brand">chocoVelvet</span> — جميع الحقوق محفوظة.</p>
+  </footer>
+
+  <script src="order.js"></script>
+
+</body>
+</html>

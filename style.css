@@ -1,0 +1,63 @@
+body {
+  font-family: "Tahoma", sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fafafa;
+  color: #333;
+  text-align: center;
+}
+
+/* الهيدر */
+.header {
+  background: #4b3a2f;
+  color: white;
+  padding: 25px 10px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 32px;
+}
+
+.header p {
+  margin: 5px 0 0;
+}
+
+/* القائمة */
+.navbar ul {
+  list-style: none;
+  padding: 15px 0;
+  margin: 0;
+  background: #e7d6c4;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #4b3a2f;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* المحتوى */
+.hero {
+  padding: 30px 15px;
+}
+
+.hero-img {
+  width: 70%;
+  max-width: 800px;
+  border-radius: 10px;
+  margin-top: 20px;
+  box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* الفوتر */
+.footer {
+  margin-top: 40px;
+  background: #4b3a2f;
+  color: white;
+  padding: 15px 0;
+}

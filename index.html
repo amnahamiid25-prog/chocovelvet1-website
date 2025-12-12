@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <title>chocoVelvet - مرحباً بكم</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+  /* تنسيق زر الوضع الليلي */
+  .dark-btn {
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    cursor: pointer;
+    background: #4b3a2f;
+    color: #fff;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    font-size: 20px;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 999;
+  }
+
+  /* الوضع الليلي */
+  .dark-mode {
+    background: #1a1a1a;
+    color: #fff;
+  }
+
+  .dark-mode .header,
+  .dark-mode .footer {
+    background: #000;
+  }
+
+  .dark-mode .navbar ul {
+    background: #333;
+  }
+
+  .dark-mode .navbar a {
+    color: #fff;
+  }
+</style>
+</head>
+
+<body>
+
+<button class="dark-btn" id="darkModeBtn">🌙</button>
+
+<header class="header">
+    <h1>chocoVelvet</h1>
+    <p>شوكولاتة فاخرة - طعم يذوب في الفم</p>
+</header>
+
+<nav class="navbar">
+    <ul>
+      <li><a href="products.html">المنتجات</a></li>
+      <li><a href="order.html">اطلب الآن</a></li>
+      <li><a href="contact.html">تواصل معنا</a></li>
+    </ul>
+</nav>
+
+<main class="hero">
+    <h2>مرحبا بكم في chocoVelvet</h2>
+    <p>أفضل أنواع الشوكولاتة المصنوعة بحرفية عالية.</p>
+
+    <img src="images/hero.jpg" alt="صورة شوكولاتة" class="hero-img">
+</main>
+
+<footer class="footer">
+    <p>© 2025 chocoVelvet. كل الحقوق محفوظة.</p>
+</footer>
+
+<script src="index.js"></script>
+</body>
+</html>
